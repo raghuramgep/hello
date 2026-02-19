@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GEPTraining\\Day4\\WebApiDay3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|d:\\geptraining\\day4\\webapiday3\\webapiday3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|solutionrelative:webapiday3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\GEPTraining\\Day4\\WebApiDay3\\WebApiDay3\\Migrations\\20260210062631_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApiDay3\\Migrations\\20260210062631_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\GEPTraining\\Day4\\WebApiDay3\\WebApiDay3\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiDay3\\Program.cs",
+              "ToolTip": "D:\\GEPTraining\\Day4\\WebApiDay3\\WebApiDay3\\Program.cs",
+              "RelativeToolTip": "WebApiDay3\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwE0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:27:19.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260210062631_InitCreate.cs",
+              "DocumentMoniker": "D:\\GEPTraining\\Day4\\WebApiDay3\\WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "RelativeDocumentMoniker": "WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "ToolTip": "D:\\GEPTraining\\Day4\\WebApiDay3\\WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "RelativeToolTip": "WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:26:31.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

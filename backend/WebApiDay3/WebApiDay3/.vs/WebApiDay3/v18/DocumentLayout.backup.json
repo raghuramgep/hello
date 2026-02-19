@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|c:\\users\\lukalapu.raghuram\\downloads\\day12-20260210t063346z-3-001\\day12\\webapiday3\\webapiday3\\webapiday3\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|solutionrelative:webapiday3\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|c:\\users\\lukalapu.raghuram\\downloads\\day12-20260210t063346z-3-001\\day12\\webapiday3\\webapiday3\\webapiday3\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|solutionrelative:webapiday3\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|c:\\users\\lukalapu.raghuram\\downloads\\day12-20260210t063346z-3-001\\day12\\webapiday3\\webapiday3\\webapiday3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|solutionrelative:webapiday3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|c:\\users\\lukalapu.raghuram\\downloads\\day12-20260210t063346z-3-001\\day12\\webapiday3\\webapiday3\\webapiday3\\migrations\\20260210062631_initcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B25A88-C958-4A04-A2C1-E2AE285D76D0}|WebApiDay3\\WebApiDay3.csproj|solutionrelative:webapiday3\\migrations\\20260210062631_initcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApiDay3\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\appsettings.Development.json",
+              "RelativeToolTip": "WebApiDay3\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T06:38:25.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "WebApiDay3\\appsettings.Production.json",
+              "ToolTip": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\appsettings.Production.json",
+              "RelativeToolTip": "WebApiDay3\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAClAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T06:36:25.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiDay3\\Program.cs",
+              "ToolTip": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\Program.cs",
+              "RelativeToolTip": "WebApiDay3\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwE0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:36:00.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260210062631_InitCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "RelativeDocumentMoniker": "WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "ToolTip": "C:\\Users\\lukalapu.raghuram\\Downloads\\Day12-20260210T063346Z-3-001\\Day12\\WebApiDay3\\WebApiDay3\\WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "RelativeToolTip": "WebApiDay3\\Migrations\\20260210062631_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:36:00.489Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
